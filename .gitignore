@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+.pytest_cache/
+grades.json
+timebot_memory.json
