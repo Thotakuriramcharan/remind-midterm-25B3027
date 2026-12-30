@@ -90,6 +90,30 @@ implementation, debug errors and prepare documentation.
 I used the Gemini API for generating responses, quiz questions
 and evaluating answers. 
 
+## Week 1 Assignment
+
+The completed Week 1 assignment is included in
+[`week1_assignment/`](week1_assignment/).
+
+**Original repository:** [Re-Mind Week 1 Assignment](https://github.com/Thotakuriramcharan/remind_week-1_assignment)
+
+### Features
+
+- Gemini-powered chatbot
+- Persistent JSON chat history
+- Last 10 questions in the sidebar
+- Daily question counter
+- Clear chat history
+
+### Run
+
+```bash
+streamlit run week1_assignment/app.py --server.port 8504
+```
+
+The application uses the existing project dependencies
+and Gemini API configuration.
+
 ## Demo Video
 
 [Watch the Midterm Demonstration](https://drive.google.com/file/d/1sfzk2Fign-iySBczdAFzMhB_-t5E7qQK/view?usp=sharing)

@@ -4,3 +4,4 @@ __pycache__/
 .pytest_cache/
 grades.json
 timebot_memory.json
+week1_assignment/chat_history.json
