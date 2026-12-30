@@ -89,3 +89,10 @@ I used ChatGPT to understand Python concepts, assist with
 implementation, debug errors and prepare documentation.
 I used the Gemini API for generating responses, quiz questions
 and evaluating answers. 
+
+## Demo Video
+
+[Watch the Midterm Demonstration](https://drive.google.com/file/d/1sfzk2Fign-iySBczdAFzMhB_-t5E7qQK/view?usp=sharing)
+
+The demonstration covers Counterbot, Timebot, Gradebot,
+automatic quiz generation, grading, and JSON persistence.
